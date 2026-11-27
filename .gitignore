@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Experimental and synthetic datasets
+RAW/
+data/raw/
+data/interim/
+data/processed/
+*.edf
+*.edf.gz
+
+# Generated outputs
+results/
+outputs/
+
+# Temporary files
+*.tmp
+*.log
+
+# Local configuration
+.env
