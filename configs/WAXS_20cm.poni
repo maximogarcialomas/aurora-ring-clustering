@@ -1,0 +1,12 @@
+# Nota: C-Order, 1 refers to the Y axis, 2 to the X axis
+# Calibration done at Tue Apr 16 09:33:59 2024
+poni_version: 2.1
+Detector: RayonixLx255
+Detector_config: {"pixel1": 8.85417e-05, "pixel2": 8.85417e-05}
+Distance: 0.19487031711735397
+Poni1: 0.23915062705569207
+Poni2: 0.009580331453334808
+Rot1: -0.004869370962583085
+Rot2: 0.0002933989938012249
+Rot3: 2.934036195266534e-10
+Wavelength: 9.998725680096795e-11
